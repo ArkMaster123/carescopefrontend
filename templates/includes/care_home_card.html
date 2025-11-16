@@ -1,0 +1,117 @@
+{% load static %}
+<div class="p-6 h-full flex flex-col">
+    <!-- Header -->
+    <div class="mb-4">
+        <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
+            <a href="{{ care_home.get_absolute_url }}" class="hover:underline">
+                {{ care_home.name }}
+            </a>
+        </h3>
+        {% if care_home.service_types %}
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800">
+                {{ care_home.service_types|truncatewords:3 }}
+            </span>
+        {% endif %}
+    </div>
+
+    <!-- Content -->
+    <div class="flex-1 space-y-3 mb-6">
+        <div class="flex items-start gap-3">
+            <div class="flex-shrink-0 w-5 h-5 text-slate-400 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+            </div>
+            <div class="flex-1">
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    {{ care_home.address|truncatechars:100 }}
+                </p>
+            </div>
+        </div>
+
+        {% if care_home.phone %}
+        <div class="flex items-center gap-3">
+            <div class="flex-shrink-0 w-5 h-5 text-slate-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                </svg>
+            </div>
+            <a href="tel:{{ care_home.phone }}" class="text-sm text-blue-600 hover:text-blue-800 hover:underline font-medium">
+                {{ care_home.phone }}
+            </a>
+        </div>
+        {% endif %}
+
+        {% if care_home.website %}
+        <div class="flex items-center gap-3">
+            <div class="flex-shrink-0 w-5 h-5 text-slate-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9v-9m0-9v9"></path>
+                </svg>
+            </div>
+            <a href="{{ care_home.website }}" target="_blank" class="text-sm text-blue-600 hover:text-blue-800 hover:underline font-medium">
+                Visit website
+            </a>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Footer with Rating and CTA -->
+    <div class="pt-6 border-t border-slate-200">
+        <div class="flex items-center justify-between mb-4">
+            {% if care_home.cqc_rating %}
+            <div class="flex items-center gap-2">
+                <span class="text-xs font-medium text-slate-500">CQC Rating</span>
+                <span class="px-3 py-1 rounded-full text-xs font-bold
+                    {% if care_home.cqc_rating == 'Outstanding' %}bg-green-100 text-green-800
+                    {% elif care_home.cqc_rating == 'Good' %}bg-blue-100 text-blue-800
+                    {% elif care_home.cqc_rating == 'Requires improvement' %}bg-yellow-100 text-yellow-800
+                    {% else %}bg-red-100 text-red-800{% endif %}">
+                    {{ care_home.cqc_rating }}
+                </span>
+            </div>
+            {% endif %}
+
+            {% if care_home.beds %}
+            <div class="text-right">
+                <div class="text-xs text-slate-500">Capacity</div>
+                <div class="text-sm font-bold text-slate-900">{{ care_home.beds }} beds</div>
+            </div>
+            {% endif %}
+        </div>
+
+        <a href="{{ care_home.get_absolute_url }}"
+           class="group w-full inline-flex items-center justify-center px-4 py-3 bg-slate-900 hover:bg-blue-600 text-white rounded-lg font-semibold text-sm transition-all duration-300 shadow-md hover:shadow-lg">
+            <span>View Details</span>
+            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+            </svg>
+        </a>
+    </div>
+
+    <!-- Location Info -->
+    {% if care_home.region or care_home.provider_name %}
+    <div class="mt-4 pt-4 border-t border-slate-100">
+        <div class="text-xs text-slate-500 space-y-1">
+            {% if care_home.region %}
+                <div class="flex items-center gap-1">
+                    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                    {{ care_home.region }}{% if care_home.local_authority %}, {{ care_home.local_authority }}{% endif %}
+                </div>
+            {% endif %}
+            {% if care_home.provider_name %}
+                <div class="flex items-center gap-1">
+                    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                    </svg>
+                    Provider: {{ care_home.provider_name|truncatechars:30 }}
+                </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+</div>

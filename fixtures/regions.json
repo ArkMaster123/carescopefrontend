@@ -1,0 +1,82 @@
+[
+  {
+    "model": "locations.region",
+    "pk": 1,
+    "fields": {
+      "name": "North East",
+      "slug": "north-east",
+      "description": "North East region includes counties like Durham, Northumberland, Tyne and Wear.",
+      "order": 1
+    }
+  },
+  {
+    "model": "locations.region", 
+    "pk": 2,
+    "fields": {
+      "name": "North West",
+      "slug": "north-west", 
+      "description": "North West region includes major cities like Manchester, Liverpool, and Preston.",
+      "order": 2
+    }
+  },
+  {
+    "model": "locations.region",
+    "pk": 3,
+    "fields": {
+      "name": "Yorkshire and the Humber",
+      "slug": "yorkshire-humber",
+      "description": "Yorkshire and the Humber region includes areas like Leeds, Sheffield, and York.",
+      "order": 3
+    }
+  },
+  {
+    "model": "locations.region",
+    "pk": 4,
+    "fields": {
+      "name": "East Midlands",
+      "slug": "east-midlands",
+      "description": "East Midlands includes cities like Birmingham, Coventry, and Leicester.",
+      "order": 4
+    }
+  },
+  {
+    "model": "locations.region",
+    "pk": 5,
+    "fields": {
+      "name": "West Midlands",
+      "slug": "west-midlands",
+      "description": "West Midlands region includes cities like Wolverhampton, Stoke-on-Trent, and Coventry.",
+      "order": 5
+    }
+  },
+  {
+    "model": "locations.region",
+    "pk": 6,
+    "fields": {
+      "name": "South East",
+      "slug": "south-east",
+      "description": "South East region includes Kent, Surrey, Sussex, and Hampshire.",
+      "order": 6
+    }
+  },
+  {
+    "model": "locations.region",
+    "pk": 7,
+    "fields": {
+      "name": "South West",
+      "slug": "south-west",
+      "description": "South West region includes Bristol, Cornwall, and Devon.",
+      "order": 7
+    }
+  },
+  {
+    "model": "locations.region",
+    "pk": 8,
+    "fields": {
+      "name": "London",
+      "slug": "london",
+      "description": "London region includes all London boroughs.",
+      "order": 8
+    }
+  }
+]

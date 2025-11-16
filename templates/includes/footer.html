@@ -1,0 +1,81 @@
+<footer class="bg-slate-900 text-white border-t border-slate-800">
+    <div class="container mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Brand -->
+            <div class="space-y-4">
+                <h5 class="text-xl font-bold">CareScope Intelligence</h5>
+                <p class="text-slate-400 leading-relaxed">
+                    Discovering quality care homes across England with comprehensive information and CQC ratings.
+                </p>
+                <p class="text-sm text-slate-500">
+                    &copy; 2024 CareScope Intelligence. All rights reserved.
+                </p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div>
+                <h5 class="text-lg font-semibold mb-4">Quick Links</h5>
+                <ul class="space-y-2">
+                    <li>
+                        <a href="{% url 'care_homes:list' %}" class="text-slate-400 hover:text-white transition-colors">
+                            All Care Homes
+                        </a>
+                    </li>
+                    <li>
+                        <a href="{% url 'locations:regions' %}" class="text-slate-400 hover:text-white transition-colors">
+                            Browse by Region
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/pricing-calculator/" class="text-slate-400 hover:text-white transition-colors">
+                            Cost Calculator
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Information -->
+            <div>
+                <h5 class="text-lg font-semibold mb-4">Information</h5>
+                <ul class="space-y-2">
+                    <li>
+                        <a href="/about/" class="text-slate-400 hover:text-white transition-colors">
+                            About Us
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/contact/" class="text-slate-400 hover:text-white transition-colors">
+                            Contact
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                            Privacy Policy
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Stats -->
+            <div>
+                <h5 class="text-lg font-semibold mb-4">Our Data</h5>
+                <ul class="space-y-3">
+                    <li class="text-slate-400">
+                        <span class="text-white font-bold">14,755+</span> Care Homes
+                    </li>
+                    <li class="text-slate-400">
+                        <span class="text-white font-bold">78.3%</span> Top Rated
+                    </li>
+                    <li class="text-slate-400">
+                        <span class="text-white font-bold">100%</span> Verified
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Bottom Bar -->
+        <div class="mt-12 pt-8 border-t border-slate-800 text-center text-sm text-slate-500">
+            <p>Built with care for families across England</p>
+        </div>
+    </div>
+</footer>

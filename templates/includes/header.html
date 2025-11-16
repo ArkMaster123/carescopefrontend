@@ -1,0 +1,36 @@
+{% load static %}
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-xl border-b border-slate-200 shadow-sm">
+    <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-20">
+            <a href="{% url 'care_homes:list' %}" class="flex items-center space-x-3 font-bold text-xl text-slate-900 hover:text-blue-600 transition-colors">
+                <img src="{% static 'images/carescopelogo.png' %}" alt="CareScope Intelligence" height="40" class="h-10" onerror="this.style.display='none'">
+                <span>CareScope Intelligence</span>
+            </a>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="{% url 'care_homes:list' %}" class="text-slate-700 hover:text-blue-600 font-medium transition-colors">Care Homes</a>
+                <a href="{% url 'locations:regions' %}" class="text-slate-700 hover:text-blue-600 font-medium transition-colors">Regions</a>
+                <a href="/pricing-calculator/" class="text-slate-700 hover:text-blue-600 font-medium transition-colors">Pricing Calculator</a>
+                <a href="/about/" class="text-slate-700 hover:text-blue-600 font-medium transition-colors">About</a>
+                <a href="/contact/" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 font-medium transition-colors">Contact</a>
+            </div>
+            
+            <button class="md:hidden p-2 text-slate-700" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden pb-4">
+            <div class="flex flex-col space-y-2">
+                <a href="{% url 'care_homes:list' %}" class="px-4 py-2 text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">Care Homes</a>
+                <a href="{% url 'locations:regions' %}" class="px-4 py-2 text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">Regions</a>
+                <a href="/pricing-calculator/" class="px-4 py-2 text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">Pricing Calculator</a>
+                <a href="/about/" class="px-4 py-2 text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">About</a>
+                <a href="/contact/" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">Contact</a>
+            </div>
+        </div>
+    </div>
+</nav>
+<div class="h-20"></div>

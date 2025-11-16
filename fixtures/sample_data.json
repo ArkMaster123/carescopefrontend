@@ -1,0 +1,445 @@
+[
+  {
+    "model": "locations.county",
+    "pk": 1,
+    "fields": {
+      "name": "Durham",
+      "slug": "durham",
+      "region": 1
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 2,
+    "fields": {
+      "name": "Northumberland",
+      "slug": "northumberland", 
+      "region": 1
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 3,
+    "fields": {
+      "name": "Tyne and Wear",
+      "slug": "tyne-and-wear",
+      "region": 1
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 4,
+    "fields": {
+      "name": "Greater Manchester",
+      "slug": "greater-manchester",
+      "region": 2
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 5,
+    "fields": {
+      "name": "Merseyside",
+      "slug": "merseyside",
+      "region": 2
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 6,
+    "fields": {
+      "name": "West Yorkshire",
+      "slug": "west-yorkshire",
+      "region": 3
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 7,
+    "fields": {
+      "name": "South Yorkshire",
+      "slug": "south-yorkshire",
+      "region": 3
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 8,
+    "fields": {
+      "name": "West Midlands",
+      "slug": "west-midlands",
+      "region": 5
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 9,
+    "fields": {
+      "name": "East Midlands",
+      "slug": "east-midlands",
+      "region": 4
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 10,
+    "fields": {
+      "name": "Kent",
+      "slug": "kent",
+      "region": 6
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 11,
+    "fields": {
+      "name": "Surrey",
+      "slug": "surrey",
+      "region": 6
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 12,
+    "fields": {
+      "name": "Hampshire",
+      "slug": "hampshire",
+      "region": 6
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 13,
+    "fields": {
+      "name": "Berkshire",
+      "slug": "berkshire",
+      "region": 6
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 14,
+    "fields": {
+      "name": "Buckinghamshire",
+      "slug": "buckinghamshire",
+      "region": 4
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 15,
+    "fields": {
+      "name": "Oxfordshire",
+      "slug": "oxfordshire",
+      "region": 4
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 16,
+    "fields": {
+      "name": "Bristol",
+      "slug": "bristol",
+      "region": 2
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 17,
+    "fields": {
+      "name": "Cornwall",
+      "slug": "cornwall",
+      "region": 7
+    }
+  },
+  {
+    "model": "locations.county",
+    "pk": 18,
+    "fields": {
+      "name": "Devon",
+      "slug": "devon",
+      "region": 7
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 1,
+    "fields": {
+      "name": "Durham City",
+      "slug": "durham-city",
+      "counties": 1
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 2,
+    "fields": {
+      "name": "Newcastle upon Tyne",
+      "slug": "newcastle-upon-tyne",
+      "counties": 1
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 3,
+    "fields": {
+      "name": "Sunderland",
+      "slug": "sunderland",
+      "counties": 1
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 4,
+    "fields": {
+      "name": "Manchester",
+      "slug": "manchester",
+      "counties": 4
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 5,
+    "fields": {
+      "name": "Liverpool",
+      "slug": "liverpool",
+      "counties": 2
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 6,
+    "fields": {
+      "name": "Leeds",
+      "slug": "leeds",
+      "counties": 3
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 7,
+    "fields": {
+      "name": "Sheffield",
+      "slug": "sheffield",
+      "counties": 3
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 8,
+    "fields": {
+      "name": "Birmingham",
+      "slug": "birmingham",
+      "counties": 5
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 9,
+    "fields": {
+      "name": "Coventry",
+      "slug": "coventry",
+      "counties": 5
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 10,
+    "fields": {
+      "name": "Leicester",
+      "slug": "leicester",
+      "counties": 4
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 11,
+    "fields": {
+      "name": "Nottingham",
+      "slug": "nottingham",
+      "counties": 4
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 12,
+    "fields": {
+      "name": "Reading",
+      "slug": "reading",
+      "counties": 6
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 13,
+    "fields": {
+      "name": "Brighton and Hove",
+      "slug": "brighton-hove",
+      "counties": 6
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 14,
+    "fields": {
+      "name": "Southampton",
+      "slug": "southampton",
+      "counties": 6
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 15,
+    "fields": {
+      "name": "Portsmouth",
+      "slug": "portsmouth",
+      "counties": 6
+    }
+  },
+  {
+    "model": "locations.town",
+    "pk": 16,
+    "fields": {
+      "name": "Canterbury",
+      "slug": "canterbury",
+      "counties": 6
+    }
+  },
+  {
+    "model": "care_homes.serviceType",
+    "pk": 1,
+    "fields": {
+      "name": "Residential Care",
+      "slug": "residential-care",
+      "description": "24-hour residential care support and assistance with daily living activities."
+    }
+  },
+  {
+    "model": "care_homes.serviceType",
+    "pk": 2,
+    "fields": {
+      "name": "Nursing Care",
+      "slug": "nursing-care",
+      "description": "Professional nursing care with qualified nurses and medical equipment."
+    }
+  },
+  {
+    "model": "care_homes.serviceType",
+    "pk": 3,
+    "fields": {
+      "name": "Mixed Care",
+      "slug": "mixed-care",
+      "description": "Combined residential and nursing care services for varying needs."
+    }
+  },
+  {
+    "model": "care_homes.carehome",
+    "pk": 1,
+    "fields": {
+      "name": "Portelet House Care Home",
+      "slug": "portelet-house-care-home",
+      "address": "123 Portelet Lane, Durham, DH1 3AB",
+      "town": 1,
+      "phone": "01342 123456",
+      "email": "info@portelet-house.co.uk",
+      "website": "https://www.portelethouse.co.uk",
+      "cqc_rating": "outstanding",
+      "number_of_beds": 45,
+      "number_of_residents": 38,
+      "year_established": 1995,
+      "description": "A family-run care home providing exceptional residential and nursing care in the heart of Durham.",
+      "facilities": "En-suite rooms, communal lounges, gardens, specialist dementia care unit, 24-hour staffing",
+      "featured": true,
+      "is_active": true,
+      "service_types": [1, 3]
+    }
+  },
+  {
+    "model": "care_homes.carehome",
+    "pk": 2,
+    "fields": {
+      "name": "Riverside Nursing Home",
+      "slug": "riverside-nursing-home",
+      "address": "456 Riverside Avenue, Manchester, M1 4EQ",
+      "town": 4,
+      "phone": "0161 832 4567",
+      "email": "admissions@riversidecare.co.uk",
+      "website": "https://www.riversidecare.co.uk",
+      "cqc_rating": "good",
+      "number_of_beds": 32,
+      "number_of_residents": 28,
+      "year_established": 2008,
+      "description": "Specialist nursing home providing expert medical care and rehabilitation services.",
+      "facilities": "Physiotherapy room, hydrotherapy pool, medical equipment, assisted bathing facilities, secure dementia unit",
+      "featured": true,
+      "is_active": true,
+      "service_types": [2]
+    }
+  },
+  {
+    "model": "care_homes.carehome",
+    "pk": 3,
+    "fields": {
+      "name": "Oak Manor Mixed Care Home",
+      "slug": "oak-manor-mixed-care",
+      "address": "78 Oak Street, Leeds, LS2 7PQ",
+      "town": 6,
+      "phone": "0113 234 5678",
+      "email": "contact@oakmanorcare.co.uk",
+      "website": "https://www.oakmanorcare.co.uk",
+      "cqc_rating": "good",
+      "number_of_beds": 28,
+      "number_of_residents": 24,
+      "year_established": 2010,
+      "description": "Modern care home offering both residential and nursing care with flexible care packages.",
+      "facilities": "Private rooms with en-suite facilities, restaurant, hair salon, activities room, library, garden areas",
+      "featured": false,
+      "is_active": true,
+      "service_types": [3]
+    }
+  },
+  {
+    "model": "care_homes.carehome",
+    "pk": 4,
+    "fields": {
+      "name": "Seaside View Residential Care",
+      "slug": "seaside-view-residential",
+      "address": "12 Sea Road, Brighton, BN2 5AB",
+      "town": 13,
+      "phone": "01273 456789",
+      "email": "info@seasideviewcare.co.uk",
+      "website": "https://www.seasideviewcare.co.uk",
+      "cqc_rating": "requires_improvement",
+      "number_of_beds": 18,
+      "number_of_residents": 15,
+      "year_established": 2015,
+      "description": "Coastal residential care home with sea views and specialized dementia care.",
+      "facilities": "Sea-view balconies, sensory gardens, reminiscence rooms, mobility assistance, 24-hour care staff",
+      "featured": false,
+      "is_active": true,
+      "service_types": [1]
+    }
+  },
+  {
+    "model": "care_homes.carehome",
+    "pk": 5,
+    "fields": {
+      "name": "London Royal Care Home",
+      "slug": "london-royal-care-home",
+      "address": "100 Buckingham Palace Road, London, SW1A 0AA",
+      "town": 16,
+      "phone": "020 7946 0123",
+      "email": "referrals@royalcare.london.nhs.uk",
+      "website": "https://www.royalcare.london.nhs.uk",
+      "cqc_rating": "outstanding",
+      "number_of_beds": 60,
+      "number_of_residents": 52,
+      "year_established": 1985,
+      "description": "Premium London care home offering exceptional residential care with royal connections.",
+      "facilities": "Luxury accommodation, royal gardens, private dining rooms, wellness center, art therapy studio, 24-hour medical staff, specialist dementia care",
+      "featured": true,
+      "is_active": true,
+      "service_types": [1, 2, 3]
+    }
+  }
+]
